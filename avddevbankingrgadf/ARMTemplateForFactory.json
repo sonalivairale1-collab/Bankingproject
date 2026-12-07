@@ -191,7 +191,7 @@
 											"type": "DatasetReference",
 											"parameters": {
 												"folder": {
-													"value": "@concat('banking/sql/',pipeline().RunId,'/',item().table_name)",
+													"value": "@concat('banking/',pipeline().RunId,'/',item().table_name)",
 													"type": "Expression"
 												}
 											}
