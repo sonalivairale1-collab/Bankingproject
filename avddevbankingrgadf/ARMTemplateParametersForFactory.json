@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "avddevbankingrgadf"
+		},
+		"ls_banking_adbws_accessToken": {
+			"value": ""
+		},
+		"ls_banking_adls_accountKey": {
+			"value": ""
+		},
+		"ls_banking_sql_password": {
+			"value": ""
+		},
+		"poojadatabricks_accessToken": {
+			"value": ""
+		},
+		"ls_banking_adbws_properties_typeProperties_existingClusterId": {
+			"value": "1128-140144-7883478b"
+		},
+		"ls_banking_adls_properties_typeProperties_url": {
+			"value": "https://avddevbankingrgadlssa.dfs.core.windows.net/"
+		},
+		"ls_banking_sql_properties_typeProperties_server": {
+			"value": "avddevbankingserversona.database.windows.net"
+		},
+		"ls_banking_sql_properties_typeProperties_database": {
+			"value": "avddevbankingsonadb"
+		},
+		"ls_banking_sql_properties_typeProperties_userName": {
+			"value": "sona"
+		},
+		"poojadatabricks_properties_typeProperties_existingClusterId": {
+			"value": "1126-060154-k98edgv6"
+		}
+	}
+}
