@@ -202,14 +202,7 @@
 			{
 				"name": "CommitBatch",
 				"type": "SqlServerStoredProcedure",
-				"dependsOn": [
-					{
-						"activity": "LoadBronze",
-						"dependencyConditions": [
-							"Succeeded"
-						]
-					}
-				],
+				"dependsOn": [],
 				"policy": {
 					"timeout": "0.12:00:00",
 					"retry": 0,
@@ -320,6 +313,33 @@
 							"type": "Expression"
 						}
 					}
+				},
+				"linkedServiceName": {
+					"referenceName": "poojadatabricks",
+					"type": "LinkedServiceReference"
+				}
+			},
+			{
+				"name": "LoadSilver",
+				"type": "DatabricksNotebook",
+				"dependsOn": [
+					{
+						"activity": "LoadBronze",
+						"dependencyConditions": [
+							"Succeeded"
+						]
+					}
+				],
+				"policy": {
+					"timeout": "0.12:00:00",
+					"retry": 0,
+					"retryIntervalInSeconds": 30,
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"notebookPath": "/Users/sonalivairale2113@gmail.com/silver_notebook"
 				},
 				"linkedServiceName": {
 					"referenceName": "poojadatabricks",
