@@ -1,0 +1,16 @@
+{
+	"name": "avddevbankingrgadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "1f210a31-eea1-49ae-8f4f-41f2ed242e70",
+		"tenantId": "48b9946f-fc59-4b2a-9846-e1fcd6b504dd"
+	}
+}
