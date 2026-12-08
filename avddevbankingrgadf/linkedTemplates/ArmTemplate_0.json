@@ -389,7 +389,7 @@
 						"type": "SqlServerStoredProcedure",
 						"dependsOn": [
 							{
-								"activity": "LoadBronze",
+								"activity": "LoadGold",
 								"dependencyConditions": [
 									"Succeeded"
 								]
@@ -506,6 +506,60 @@
 									"type": "Expression"
 								}
 							}
+						},
+						"linkedServiceName": {
+							"referenceName": "poojadatabricks",
+							"type": "LinkedServiceReference"
+						}
+					},
+					{
+						"name": "LoadSilver",
+						"type": "DatabricksNotebook",
+						"dependsOn": [
+							{
+								"activity": "LoadBronze",
+								"dependencyConditions": [
+									"Succeeded"
+								]
+							}
+						],
+						"policy": {
+							"timeout": "0.12:00:00",
+							"retry": 0,
+							"retryIntervalInSeconds": 30,
+							"secureOutput": false,
+							"secureInput": false
+						},
+						"userProperties": [],
+						"typeProperties": {
+							"notebookPath": "/Users/sonalivairale2113@gmail.com/sonali_finance/Silver_finance"
+						},
+						"linkedServiceName": {
+							"referenceName": "poojadatabricks",
+							"type": "LinkedServiceReference"
+						}
+					},
+					{
+						"name": "LoadGold",
+						"type": "DatabricksNotebook",
+						"dependsOn": [
+							{
+								"activity": "LoadSilver",
+								"dependencyConditions": [
+									"Succeeded"
+								]
+							}
+						],
+						"policy": {
+							"timeout": "0.12:00:00",
+							"retry": 0,
+							"retryIntervalInSeconds": 30,
+							"secureOutput": false,
+							"secureInput": false
+						},
+						"userProperties": [],
+						"typeProperties": {
+							"notebookPath": "/Users/sonalivairale2113@gmail.com/Gold_finance"
 						},
 						"linkedServiceName": {
 							"referenceName": "poojadatabricks",
